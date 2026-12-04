@@ -1,7 +1,7 @@
 {
- "builtAt": "2026-12-04T19:58:37.184Z",
+ "builtAt": "2026-12-04T20:24:07.685Z",
  "from": "HEAD",
- "hash": "c679d4364e",
+ "hash": "9e922b56ee",
  "files": {
   "zones/zon_gate.glb": 979920,
   "zones/zon_plaza.glb": 1500924,
@@ -422,11 +422,11 @@
   "characters/chr_gnome.glb": 34736,
   "characters/chr_real_dodo.glb": 272556,
   "characters/chr_real_dodo_hair.glb": 284932,
-  "characters/chr_real_dodo_hair_lite.glb": 77576,
+  "characters/chr_real_dodo_hair_lite.glb": 87436,
   "characters/chr_real_dodo_lite.glb": 166468,
   "characters/chr_real_toto.glb": 438112,
   "characters/chr_real_toto_hair.glb": 390788,
-  "characters/chr_real_toto_hair_lite.glb": 106284,
+  "characters/chr_real_toto_hair_lite.glb": 125176,
   "characters/chr_real_toto_lite.glb": 216644,
   "characters/chr_scarecrow_farm.glb": 37120,
   "characters/chr_scarecrow_garden.glb": 42844,
