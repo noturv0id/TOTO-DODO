@@ -1,7 +1,7 @@
 {
- "builtAt": "2026-12-06T11:31:59.159Z",
+ "builtAt": "2026-12-06T13:23:41.831Z",
  "from": "HEAD",
- "hash": "c3cbbec46c",
+ "hash": "fb7288bdea",
  "files": {
   "zones/zon_gate.glb": 998080,
   "zones/zon_plaza.glb": 1500924,
@@ -326,7 +326,9 @@
   "tex/T_avatar_mask_256.webp": 29314,
   "characters/chr_avatar_clips.glb": 523536,
   "characters/chr_gnome.glb": 34736,
+  "characters/chr_k_b_cow.glb": 868840,
   "characters/chr_k_b_goth.glb": 612136,
+  "characters/chr_k_b_spiderman.glb": 1043580,
   "characters/chr_scarecrow_farm.glb": 37120,
   "characters/chr_scarecrow_garden.glb": 42844,
   "characters/chr_snowman.glb": 114688,
