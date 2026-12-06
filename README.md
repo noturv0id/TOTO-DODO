@@ -32,18 +32,6 @@ a safe place for us to love, share, and have fun.
 | 🏝️ **our island** | the whole diary as a little 3D world we can explore together |
 | ☁️ **everywhere** | saved online, so every phone and computer opens the same |
 
-<br />
-
-## 🏝️ the island
-
-Tap **3D** in the header to go to the island, and **2D** to come back.
-
-Walk around with our pets, ride the scooter or a unicorn, bake at dodo's bakery, grow our garden and forest, make bouquets for the bunnies at the flower stall, look after the farm, feed the ducks, play mini games, race little karts round the sky track, ride the sky coaster, the balloon and the daisy wheel (jump out with a parachute anytime), decorate our willow, watch things together in the cinema, and take photos together at the photo wall. We can dress ourselves and our pets up too, with lots of haircuts and outfits for a boy or a girl, and pick the island's theme, day or night and the weather from the 🎨 menu, or switch on the other one's sky so the island follows their real weather and time. Everything we make is saved for both of us, and we can see each other when we're both online.
-
-Everything on the island was made in Blender: the paths, lawn, trees, flowers, houses and rooms, the bakery, animals, avatars, rides and their animations.
-
-- **phone:** left thumb to walk, drag to look
-- **computer:** WASD to walk, mouse to look, E to open things
 
 <br />
 
@@ -57,12 +45,6 @@ Everything on the island was made in Blender: the paths, lawn, trees, flowers, h
 
 </div>
 
-<br />
-
-## 📲 add it to your phone
-
-- **iphone:** safari → share → *add to home screen*
-- **android:** chrome → ⋮ → *install app*
 
 <br />
 
