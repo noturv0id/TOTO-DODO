@@ -51,8 +51,8 @@
           preload.rel = "preload";
           preload.as = "image";
           preload.type = "image/webp";
-          preload.setAttribute("imagesrcset", art + "launching.webp 940w, " + art + "launching-pc.webp 1671w");
-          preload.setAttribute("imagesizes", "100vw");
+          // the same picture the launch <picture> shows (PC art from 721px wide)
+          preload.href = art + (matchMedia("(min-width: 721px)").matches ? "launching-pc.webp" : "launching.webp");
           preload.setAttribute("fetchpriority", "high");
           document.head.appendChild(preload);
           // the pinned photos from last visit start loading right away
@@ -98,7 +98,7 @@
       onload="this.media='all'"
     />
     <link rel="stylesheet" href="./assets/main-UN73GA7Y.css" />
-    <link rel="modulepreload" href="./assets/main-VJGARW6N.js" />
+    <link rel="modulepreload" href="./assets/main-GPRDLMDJ.js" />
     <script>
       window.__THEME_CSS__ = {"glass":"./assets/theme-glass-573BC690.css","pink":"./assets/theme-pink-F7288814.css","purple":"./assets/theme-purple-23AEB002.css","red":"./assets/theme-red-7FE89D55.css"};
       (function () {
@@ -898,7 +898,7 @@
       </div>
     </div>
 
-    <script type="module" src="./assets/main-VJGARW6N.js"></script>
+    <script type="module" src="./assets/main-GPRDLMDJ.js"></script>
     <script>
       window.setTimeout(() => {
         const splash = document.getElementById("launchSplash");
