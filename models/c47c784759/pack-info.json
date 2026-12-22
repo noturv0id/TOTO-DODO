@@ -1,7 +1,7 @@
 {
- "builtAt": "2026-12-22T17:49:14.007Z",
+ "builtAt": "2026-12-22T18:33:09.196Z",
  "from": "HEAD",
- "hash": "006580462a",
+ "hash": "c47c784759",
  "files": {
   "zones/zon_gate.glb": 998156,
   "zones/zon_plaza.glb": 1381824,
@@ -324,7 +324,7 @@
   "tex/T_avatar_mask_512.webp": 61328,
   "tex/T_avatar_mask_256.webp": 29314,
   "characters/chr_avatar_clips.glb": 523536,
-  "characters/chr_base_clips.glb": 993584,
+  "characters/chr_base_clips.glb": 1192436,
   "characters/chr_gnome.glb": 34736,
   "characters/chr_k_b_base.glb": 145828,
   "characters/chr_k_b_base_lite.glb": 104304,
