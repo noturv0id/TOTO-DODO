@@ -2,7 +2,7 @@
 // App-shell service worker: the page itself is network-first (so new builds
 // show up right away) with the cached shell as the offline fallback; the
 // hashed js/css/images are immutable, so they are served cache-first.
-const CACHE_VERSION = "6a3ad7b5da55";
+const CACHE_VERSION = "e846d29aad58";
 const SHELL_CACHE = `shell-${CACHE_VERSION}`;
 const RUNTIME_CACHE = "runtime-v1";
 const PRECACHE_URLS = [
@@ -17,10 +17,10 @@ const PRECACHE_URLS = [
   "./assets/cursor-RP7TFDIH.cur",
   "./assets/html2canvas-NJ3BO7AK.js",
   "./assets/index.es-DXGQN5RH.js",
-  "./assets/island-U6JBJQNL.js",
+  "./assets/island-ML6WFI52.js",
   "./assets/jspdf.es.min-R65DRENT.js",
   "./assets/lib-SF24IEOZ.js",
-  "./assets/main-6MTP5RYT.js",
+  "./assets/main-KSDBVWLH.js",
   "./assets/main-NYABXAYL.css",
   "./assets/purify.es-2OEQ7OL2.js",
   "./assets/quill-ESFKR4IC.js",
