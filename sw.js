@@ -2,28 +2,30 @@
 // App-shell service worker: the page itself is network-first (so new builds
 // show up right away) with the cached shell as the offline fallback; the
 // hashed js/css/images are immutable, so they are served cache-first.
-const CACHE_VERSION = "520eef7d68b1";
+const CACHE_VERSION = "623c912ed66d";
 const SHELL_CACHE = `shell-${CACHE_VERSION}`;
 const RUNTIME_CACHE = "runtime-v1";
 const PRECACHE_URLS = [
   "./",
   "./anniversary-wrapper.html",
-  "./assets/browser-3MIGTY62.js",
-  "./assets/chunk-7Q3KMIU4.js",
-  "./assets/chunk-FYVDEXHE.js",
-  "./assets/chunk-HLDC4GTP.js",
-  "./assets/chunk-MXNHRDY2.js",
-  "./assets/chunk-TLIUWE2Z.js",
+  "./assets/browser-QV2BVPZH.js",
+  "./assets/chunk-2225ZDJM.js",
+  "./assets/chunk-C333D36K.js",
+  "./assets/chunk-KYPLWHHL.js",
+  "./assets/chunk-UU5NQGP5.js",
+  "./assets/chunk-VSIJS7P4.js",
+  "./assets/chunk-W7HTDIP5.js",
   "./assets/cursor-RP7TFDIH.cur",
-  "./assets/html2canvas-NJ3BO7AK.js",
-  "./assets/index.es-DXGQN5RH.js",
-  "./assets/island-2XTYDDM3.js",
-  "./assets/jspdf.es.min-R65DRENT.js",
-  "./assets/lib-SF24IEOZ.js",
-  "./assets/main-F44X2RO6.css",
-  "./assets/main-TIUFHZEZ.js",
-  "./assets/purify.es-2OEQ7OL2.js",
-  "./assets/quill-ESFKR4IC.js",
+  "./assets/html2canvas-YXL5NV56.js",
+  "./assets/index.es-KYX7YUGW.js",
+  "./assets/island-MWZVFQPP.js",
+  "./assets/jspdf.es.min-7CXK4ULI.js",
+  "./assets/lib-OKBY7ICN.js",
+  "./assets/main-LLJ27L2Z.css",
+  "./assets/main-ZMVGXTRP.js",
+  "./assets/photo-album-53PUKXF5.js",
+  "./assets/purify.es-S2SKZUTP.js",
+  "./assets/quill-7QISWEON.js",
   "./assets/theme-glass-573BC690.css",
   "./assets/theme-pink-F7288814.css",
   "./assets/theme-purple-23AEB002.css",
