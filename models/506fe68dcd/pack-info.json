@@ -1,7 +1,7 @@
 {
- "builtAt": "2026-12-25T21:32:52.577Z",
+ "builtAt": "2026-12-26T04:26:46.283Z",
  "from": "HEAD",
- "hash": "449464ebe8",
+ "hash": "506fe68dcd",
  "files": {
   "zones/zon_gate.glb": 749600,
   "zones/zon_plaza.glb": 905780,
@@ -122,7 +122,7 @@
   "zones/zon_lake.glb": 145892,
   "zones/zon_lake_raw.glb": 256984,
   "zones/zon_lake_chill.glb": 487024,
-  "zones/zon_lake_swings.glb": 363204,
+  "zones/zon_lake_swings.glb": 363312,
   "zones/zon_lake_swings_raw.glb": 78224,
   "zones/zon_lake_picnic.glb": 91628,
   "tex/T_bakery_1024.webp": 159166,
