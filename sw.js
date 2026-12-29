@@ -2,7 +2,7 @@
 // App-shell service worker: the page itself is network-first (so new builds
 // show up right away) with the cached shell as the offline fallback; the
 // hashed js/css/images are immutable, so they are served cache-first.
-const CACHE_VERSION = "578086429ddf";
+const CACHE_VERSION = "ee7c40d764f8";
 const SHELL_CACHE = `shell-${CACHE_VERSION}`;
 const RUNTIME_CACHE = "runtime-v1";
 const PRECACHE_URLS = [
@@ -18,17 +18,17 @@ const PRECACHE_URLS = [
   "./assets/cursor-RP7TFDIH.cur",
   "./assets/html2canvas-YXL5NV56.js",
   "./assets/index.es-KYX7YUGW.js",
-  "./assets/island-CWXY3MU5.js",
+  "./assets/island-SJXCFKYU.js",
   "./assets/jspdf.es.min-7CXK4ULI.js",
   "./assets/lib-OKBY7ICN.js",
-  "./assets/main-34NRF5NY.js",
-  "./assets/main-KLH6N754.css",
+  "./assets/main-3I6I2E7Z.js",
+  "./assets/main-5RF5UIVV.css",
   "./assets/photo-album-53PUKXF5.js",
   "./assets/purify.es-S2SKZUTP.js",
   "./assets/quill-7QISWEON.js",
-  "./assets/theme-glass-573BC690.css",
+  "./assets/theme-glass-DE6EE4AE.css",
   "./assets/theme-pink-F7288814.css",
-  "./assets/theme-purple-23AEB002.css",
+  "./assets/theme-purple-ACAE0EB4.css",
   "./assets/theme-red-7FE89D55.css",
   "./cursors/red.cur",
   "./discord-wide.png",
